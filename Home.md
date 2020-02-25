@@ -1,2 +1,5 @@
-Welcome to the informations wiki!
-Update pedroch
+Bienvenue dans le wiki du cours du cours d'Info2.
+
+## FAQ et informations techniques
+- [Erreurs liées à Docker](https://github.com/heigvd-tin-Info2-Mi-1-B/informations/wiki/Erreur-courantes-avec-Docker)
+- [Commandes de base dans un terminal](https://github.com/heigvd-tin-Info2-Mi-1-B/informations/wiki/Commandes-de-base-dans-un-terminal)
