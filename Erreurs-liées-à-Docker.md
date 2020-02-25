@@ -4,7 +4,7 @@ Liste des problèmes courants et comment les résoudre...
 - [Utilisation de container Linux impossible](#utilisation-de-container-linux-impossible)
 - [Démarrage de Docker impossible](#démarrage-de-docker-impossible)
 - [Fichiers locaux inaccessibles](#fichiers-locaux-inaccessibles)
-- [Docker ne tourne pas avec les droits administrateur](#docker-ne-tourne-pas-avec-les-droits-administrateur)
+- [Docker ne tourne pas ( + avec les droits administrateur)](#docker-ne-tourne-pas---avec-les-droits-administrateur)
 - [Port inaccessible](#port-inaccessible)
 ---
 #### Utilisation de container Linux impossible
@@ -69,7 +69,7 @@ Solution :
 - Appuyer sur 'Apply' en bas.
 
 ---
-#### Docker ne tourne pas avec les droits administrateur
+#### Docker ne tourne pas ( + avec les droits administrateur)
 Message d'erreur :
 ```console
 > docker run -it -p 127.0.0.1:8080:8080 -v 'WORKDIR:path\to\dir' -v 'WORKDIR:path\to\dir' 'container'
