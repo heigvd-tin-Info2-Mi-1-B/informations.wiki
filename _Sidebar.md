@@ -1,4 +1,5 @@
-- Bugs et informations techniques
-  - [Commandes de base dans un terminal](https://github.com/heigvd-tin-Info2-Mi-1-B/informations/wiki/Commandes-de-base-dans-un-terminal)
-  - [Erreurs liées à Docker](https://github.com/heigvd-tin-Info2-Mi-1-B/informations/wiki/Erreurs-li%C3%A9es-%C3%A0-Docker)
+- [Home]()
+- Bugs et infos techniques
+  - [Commandes pour le terminal](https://github.com/heigvd-tin-Info2-Mi-1-B/informations/wiki/Commandes-de-base-dans-un-terminal)
+  - [Erreurs dans Docker](https://github.com/heigvd-tin-Info2-Mi-1-B/informations/wiki/Erreurs-li%C3%A9es-%C3%A0-Docker)
   - [Ouverture de l'IDE](https://github.com/heigvd-tin-Info2-Mi-1-B/informations/wiki/Ouverture-de-l'IDE)
