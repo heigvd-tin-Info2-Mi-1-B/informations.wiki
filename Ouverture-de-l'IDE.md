@@ -4,8 +4,7 @@ Etape à effectuer afin d'avoir VisualStudio Code dans le navigateur :
 - ouvrir `PowerShell` (Windows) ou `Terminal` (macOS) et lancer la commande
 
   ```console
-  docker run -it -p 127.0.0.1:8080:8080 -v 'WORKDIR:/home/coder/.local/share/code-server' -v
-  'WORKDIR:/home/coder/project' container
+  > docker run -it -p 127.0.0.1:8080:8080 -v 'WORKDIR:path\to\dir' -v 'WORKDIR:path\to\dir' 'container'
   ```
 - ouvir un ~vrai~ navigateur (Chrome, Opera, Firefox, Safari) et taper
   ```console
