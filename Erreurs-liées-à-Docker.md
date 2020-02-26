@@ -113,3 +113,18 @@ Solution :
   ```console
   > docker run -it -p 127.0.0.1:8081:8080 -v 'WORKDIR:path\to\dir' -v 'WORKDIR:path\to\dir' 'container'
   ```
+
+
+---
+#### La session n'a pas les droits d'administrateurs
+Message d'erreur :
+```console
+> docker run -it -p 127.0.0.1:8080:8080 -v 'WORKDIR:path\to\dir' -v 'WORKDIR:path\to\dir' 'container'
+
+```
+Raison : la session actuelle n'est pas le droits d'administrateurs
+
+Solution : 
+Il y deux possibilités : 
+- Passer sur la session principale et travailler sur celle-là
+- Cliquer droit sur 'Windows PowerShell' et sélectionner 'Plus')>'Run as administrator'
