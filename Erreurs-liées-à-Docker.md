@@ -6,6 +6,7 @@ Liste des problèmes courants et comment les résoudre...
 - [Fichiers locaux inaccessibles](#fichiers-locaux-inaccessibles)
 - [Docker ne tourne pas ( + avec les droits administrateur)](#docker-ne-tourne-pas---avec-les-droits-administrateur)
 - [Port inaccessible](#port-inaccessible)
+- [La session n'a pas les droits d'administrateurs](#la-session-n-a-pas-les-droits-d-administrateurs)
 ---
 #### Utilisation de container Linux impossible
 Message d'erreur :
