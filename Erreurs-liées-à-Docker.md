@@ -6,7 +6,7 @@ Liste des problèmes courants et comment les résoudre...
 - [Fichiers locaux inaccessibles](#fichiers-locaux-inaccessibles)
 - [Docker ne tourne pas ( + avec les droits administrateur)](#docker-ne-tourne-pas---avec-les-droits-administrateur)
 - [Port inaccessible](#port-inaccessible)
-- [La session n'a pas les droits d'administrateurs](#la-session-n-a-pas-les-droits-d-administrateurs)
+- [La session n'a pas les droits administrateurs](#la-session-n---a-pas-les-droits-administrateurs)
 ---
 #### Utilisation de container Linux impossible
 Message d'erreur :
@@ -117,7 +117,7 @@ Solution :
 
 
 ---
-#### La session n'a pas les droits d'administrateurs
+#### La session n'a pas les droits administrateurs
 Message d'erreur :
 ```console
 > docker run -it -p 127.0.0.1:8080:8080 -v 'WORKDIR:path\to\dir' -v 'WORKDIR:path\to\dir' 'container'
